@@ -18,6 +18,12 @@
             <version>4.38.0</version>
         </dependency>
 
+<dependency>
+    <groupId>io.github.bonigarcia</groupId>
+    <artifactId>webdrivermanager</artifactId>
+    <version>5.8.0</version>
+</dependency>
+
 <!-- Guava (Required to fix NoClassDefFoundError) -->
 <dependency>
     <groupId>com.google.guava</groupId>
@@ -39,8 +45,13 @@
             <artifactId>testng</artifactId>
             <version>7.11.0</version>
            </dependency>
-           
 
+
+        <dependency>
+        	<groupId>sagarsablecompany</groupId>
+        	<artifactId>SeleniumFramworkDesiginng</artifactId>
+        	<version>0.0.1-SNAPSHOT</version>
+        </dependency>
     </dependencies>
 
     <build>
